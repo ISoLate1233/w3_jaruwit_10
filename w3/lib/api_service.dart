@@ -12,7 +12,7 @@ class ApiService{
         return data.map((e) => Product.formJson(e)).toList();
       }
       else{
-        throw Exception('โหลดไม่สำเร็จ');
+        throw Exception('error');
       }
 
     }
